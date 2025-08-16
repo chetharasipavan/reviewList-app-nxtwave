@@ -1,0 +1,107 @@
+/* Write your code here */
+body {
+  margin: 0px;
+}
+* {
+  box-sizing: border-box;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/reviews-bg.png');
+  background-size: cover;
+  padding: 5%;
+}
+
+.reviews-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.review-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.btn {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+.arrow {
+  width: 100%;
+}
+
+.heading {
+  font-family: 'Roboto';
+  font-weight: 600;
+  color: #ffffff;
+}
+.username {
+  font-family: 'Roboto';
+  font-weight: 400;
+  color: #ffffff;
+}
+.company-name {
+  font-family: 'Roboto';
+  font-weight: 400;
+  color: #171f46;
+}
+.description {
+  font-family: 'Roboto';
+  font-weight: 400;
+  color: #171f46;
+}
+
+@media (max-width: 767px) {
+  .btn {
+    width: 25vw;
+  }
+  .heading {
+    font-size: 10vw;
+  }
+  .user-review-img {
+    width: 30vw;
+  }
+  .username{
+    font-size: 5vw;
+  }
+  .company-name{
+    font-size: 4vw;
+  }
+  .description{
+    font-size: 3vw;
+  }
+}
+
+@media (min-width: 768px) {
+  .reviews-container{
+    width: 80%;
+  }
+  .btn {
+    width: 10vw;
+  }
+  .heading {
+    font-size: 5vw;
+  }
+  .user-review-img {
+    width: 20vw;
+  }
+  .username{
+    font-size: 3vw;
+  }
+  .company-name{
+    font-size: 3vw;
+  }
+  .description{
+    font-size: 2vw;
+  }
+}
